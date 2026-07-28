@@ -1,0 +1,12 @@
+# This repo is markdown-only, but excluded belt-and-braces in case any
+# working files or credentials ever land here by accident.
+.env
+.env.*
+!.env.example
+*.tfvars
+*.tfstate
+*.tfstate.*
+*.pem
+*.key
+credentials.json
+.DS_Store
